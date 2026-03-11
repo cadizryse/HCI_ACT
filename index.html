@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Maryrose M. Cadiz — Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-links">
+      <a href="#hero-section">About</a>
+      <a href="#academic-strategy">Skills/Exp</a>
+      <a href="#future-vision">Vision</a>
+      <a href="#beyond-screen">Play</a>
+      <a href="#personal-facts">Facts</a>
+      <a href="#connect-contact">Contact</a>
+      <a href="#proof-gallery">Me in Frames</a>
+    </div>
+  </nav>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="particles" id="particles"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <div class="live-clock" id="liveClock"></div>
+
+  <div class="mood-widget" id="moodWidget">
+    <div class="mood-label">Today's Mood</div>
+    <div class="mood-options">
+      <span class="mood-btn" data-mood="🔥">🔥</span>
+      <span class="mood-btn" data-mood="😊">😊</span>
+      <span class="mood-btn" data-mood="😐">😐</span>
+      <span class="mood-btn" data-mood="😴">😴</span>
+      <span class="mood-btn" data-mood="💪">💪</span>
+    </div>
+    <div class="mood-result" id="moodResult">Not set</div>
+  </div>
+
+  <button id="modeToggle">☀ Light</button>
+
+  <div class="container">
+    <section id="hero-section" class="hero-section">
+      <div class="hero-top">
+        <div class="avatar-wrap">
+          <img src="images/Cadiz.jpg" alt="Maryrose M. Cadiz" class="avatar" id="avatar"
+               onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex'"/>
+          <div class="avatar-fallback" id="avatar-fallback">MC</div>
+          <div class="status-dot"></div>
+          <div class="avatar-ring"></div>
+        </div>
+
+        <div class="hero-info">
+          <div class="hero-tag">✦ Willing to learn & grow</div>
+          <h1 id="student-name">Maryrose M. <span>Cadiz</span></h1>
+          <div class="role">BS Information Technology · 2nd year · Growth-Oriented</div>
+          <p class="bio">Live, Love, Life. I am a student who values self-respect and constant growth. Whether it's mastering Figma or perfecting a recipe, I am always willing to learn as long as it helps me evolve.</p>
+
+          <div class="badges">
+            <span class="badge">🏫 Quezon City University</span>
+            <span class="badge">📍 QC / Former Province Resident</span>
+            <span class="badge">🍳 Skill: Cooking</span>
+            <span class="badge">📖 Discipline: Reading</span>
+            <span class="badge">🌏 Philippines 🇵🇭</span>
+          </div>
+
+          <div class="hero-social">
+            <a href="mailto:cadiz.maryrose@gmail.com" class="social-icon" title="Email">✉️</a>
+            <a href="#" class="social-icon" title="Music">🎵</a>
+            <a href="#" class="social-icon" title="GitHub">🐙</a>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num" data-count="1">0</div>
+            <div class="stat-label">Main Value: Respect</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="2">0</div>
+            <div class="stat-label">Hobbies: Cook & Music</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num gpa-stat">1.46</div>
+            <div class="stat-label">GPA Success</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="grid-section">
+      <div class="grid">
+        <div class="card" id="future-vision">
+          <div class="card-header">
+            <div class="card-icon icon-green">🎯</div>
+            <h2>Future Vision</h2>
+          </div>
+          <div class="goal-item">
+            <div class="goal-num">5Y</div>
+            <div class="goal-text">
+              <strong>Living Life to the Fullest</strong>
+              <span>Earning the salary I deserve and being with my Mom.</span>
+            </div>
+          </div>
+          <div class="goal-item">
+            <div class="goal-num">01</div>
+            <div class="goal-text">
+              <strong>The "Sunday Reset"</strong>
+              <span>Maintain my proud habit of resetting for the week ahead.</span>
+            </div>
+          </div>
+          <div class="goal-item">
+            <div class="goal-num">02</div>
+            <div class="goal-text">
+              <strong>Problem Solving</strong>
+              <span>Interested in solving issues related to crime scenes.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="academic-strategy">
+          <div class="card-header">
+            <div class="card-icon icon-purple">⚡</div>
+            <h2>Academic Strategy</h2>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-meta"><span class="skill-name">Active Recall</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="100"></div></div>
+              <div class="skill-proof">Practice testing is the tip that helps me the most.</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="skill-name">Focus & Review</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+              <div class="skill-proof">Concentrating solely on my reviewer ensures a "study win."</div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-meta"><span class="skill-name">Figma Design</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              <div class="skill-proof">My first Figma project turned out into a great output.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon icon-red">🧳</div>
+            <h2>Work Ethic</h2>
+          </div>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-content">
+                <div class="tl-title">Anti-Cramming Policy</div>
+                <div class="tl-desc">"I always do it as fast as I can; I'm not into cramming."</div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-content">
+                <div class="tl-title">Discipline Source</div>
+                <div class="tl-desc">Reading books has taught me the discipline I apply to life.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon icon-gold">💡</div>
+            <h2>Growth Mindset</h2>
+          </div>
+          <div class="needs-grid">
+            <div class="need-card">
+              <div class="need-icon">🌊</div>
+              <div class="need-title">Calmness</div>
+              <div class="need-desc">Shaped by the chaos of life to choose calm and thought first.</div>
+            </div>
+            <div class="need-card">
+              <div class="need-icon">👂</div>
+              <div class="need-title">Listening</div>
+              <div class="need-desc">Putting advice into my system to lead me toward growth.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-fun" id="beyond-screen">
+          <div class="card-header">
+            <div class="card-icon icon-pink">🌈</div>
+            <h2>Beyond The Screen</h2>
+          </div>
+          <div class="fun-grid">
+            <div class="fun-item">
+              <div class="fun-emoji">🍳</div>
+              <div class="fun-title">Cooking</div>
+              <div class="fun-desc">A hobby turned into a valued skill I practice daily.</div>
+            </div>
+            <div class="fun-item">
+              <div class="fun-emoji">🎸</div>
+              <div class="fun-title">Music</div>
+              <div class="fun-desc">Playing music gives me peace and helps me stay centered.</div>
+            </div>
+            <div class="fun-item">
+              <div class="fun-emoji">👩‍👧</div>
+              <div class="fun-title">Mom</div>
+              <div class="fun-desc">My inspiration outside of school. Always.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="personal-facts">
+          <div class="card-header">
+            <div class="card-icon icon-cyan">🧠</div>
+            <h2>Personal Facts</h2>
+          </div>
+          <div class="facts-list">
+            <div class="fact-item" onclick="this.classList.toggle('revealed')">
+              <div class="fact-q">🔮 Fact #1</div>
+              <div class="fact-a">I have always been a lola's girl.</div>
+            </div>
+            <div class="fact-item" onclick="this.classList.toggle('revealed')">
+              <div class="fact-q">🔮 Fact #2</div>
+              <div class="fact-a">I lived in the province before moving to the city.</div>
+            </div>
+            <div class="fact-item" onclick="this.classList.toggle('revealed')">
+              <div class="fact-q">🔮 Fact #3</div>
+              <div class="fact-a">Being myself means being truth.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon icon-purple">🧬</div>
+            <h2>Freshman Tip</h2>
+          </div>
+          <div class="personality-wrap">
+            <div class="mbti-badge">Balance</div>
+            <div class="mbti-desc">Study, but don't forget to enjoy your social life. Treat yourself for small wins, but stay in control.</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon icon-green">📡</div>
+            <h2>Current Routine</h2>
+          </div>
+          <div class="currently-list">
+            <div class="curr-item">
+              <span class="curr-icon">🍳</span>
+              <div class="curr-text">
+                <div class="curr-label">Practicing</div>
+                <div class="curr-val">Cooking daily and loving the routine.</div>
+              </div>
+            </div>
+            <div class="curr-item">
+              <span class="curr-icon">📘</span>
+              <div class="curr-text">
+                <div class="curr-label">Discipline</div>
+                <div class="curr-val">Consistently reading to build focus.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card full" id="connect-contact">
+          <div class="card-header">
+            <div class="card-icon icon-green">📬</div>
+            <h2>Connect with Me</h2>
+          </div>
+          <p class="contact-sub">Always open to growth, advice, and a peaceful conversation.</p>
+          <div class="contact-row">
+            <a class="contact-btn primary" href="mailto:cadiz.maryrose@gmail.com">✉️ Send Email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fun-section" class="fun-section">
+      <div class="fun-section-header">
+        <div class="section-label">✨ Inspiration Zone</div>
+        <h2 class="section-title">My Motto</h2>
+        <div class="gradient-line"></div>
+      </div>
+      <div class="quote-wrap" style="text-align: center;">
+        <div class="quote-text" style="font-size: 30px;">"Live, Love, Life."</div>
+        <div class="quote-author">— Maryrose M. Cadiz</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-name">Maryrose M. Cadiz</div>
+      <div class="footer-sub">BSIT · 2nd year · Growth-Oriented</div>
+      <div class="footer-copy">© 2026 — Personal Student Portfolio</div>
+    </footer>
+  </div>
+
+  <section id="proof-gallery" class="gallery-section">
+    <div class="fun-section-header">
+      <div class="section-label">📸 Personal Proof</div>
+      <h2 class="section-title">Life & Personality in Frames</h2>
+      <div class="gradient-line"></div>
+    </div>
+
+    <div class="image-grid">
+      <div class="proof-card">
+        <img src="images/lola.jpg" alt="Lola's Girl" class="proof-img">
+        <div class="proof-overlay"><span>Always a Lola's Girl 👵❤️</span></div>
+      </div>
+      <div class="proof-card">
+        <img src="images/cook.jpg" alt="Cooking" class="proof-img">
+        <div class="proof-overlay"><span>Sunday Reset / Cooking 🍳</span></div>
+      </div>
+      <div class="proof-card">
+        <img src="images/music.jpg" alt="Music" class="proof-img">
+        <div class="proof-overlay"><span>Finding Peace in Music 🎵</span></div>
+      </div>
+      <div class="proof-card">
+        <img src="images/figma.png" alt="Figma Project" class="proof-img">
+        <div class="proof-overlay"><span>First Figma Major Project 💻</span></div>
+      </div>
+      <div class="proof-card">
+        <img src="images/read.jpg" alt="Reading" class="proof-img">
+        <div class="proof-overlay"><span>Disciplined through Reading 📚</span></div>
+      </div>
+      <div class="proof-card">
+        <img src="images/growth.jpg" alt="Growth" class="proof-img">
+        <div class="proof-overlay"><span>Willing to Learn 🌿</span></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
